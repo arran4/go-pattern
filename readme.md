@@ -2296,6 +2296,23 @@ ExampleNewShojo_pink demonstrates a pink variant.
 ```
 
 
+### Stipple16 Pattern
+
+ExampleNewStipple16 demonstrates a custom monochrome tiled fill inspired by
+GEM/TOS VDI user-defined fill patterns (section 7.4.6.19).
+https://aresluna.org/ui-style-guides/GEM%20and%20TOS/The%20documentation%20for%20TOS/vdi_attribute.html
+The diamond is an original illustration, not an indexed GEM preset.
+
+![Stipple16 Pattern](stipple16.png)
+
+```go
+	return NewStipple16(
+		SetLineColor(color.Black),
+		SetSpaceColor(color.White),
+	)
+```
+
+
 ### Stone Pattern
 
 

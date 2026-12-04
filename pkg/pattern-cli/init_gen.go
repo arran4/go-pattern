@@ -491,6 +491,9 @@ func RegisterGeneratedCommands(fm dsl.FuncMap) {
 	fm["speed_lines"] = func(args []string, input image.Image) (image.Image, error) {
 		return pattern.NewSpeedLines(), nil
 	}
+	fm["stipple16"] = func(args []string, input image.Image) (image.Image, error) {
+		return pattern.NewStipple16(), nil
+	}
 	fm["subpixel_lines"] = func(args []string, input image.Image) (image.Image, error) {
 		return pattern.NewSubpixelLines(), nil
 	}
