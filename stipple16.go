@@ -31,10 +31,10 @@ func (p *Stipple16) At(x, y int) color.Color {
 // background. Its default diamond is an original example, not a historical preset.
 func NewStipple16(ops ...func(any)) image.Image {
 	p := &Stipple16{
-		Null: Null{bounds: image.Rect(0, 0, 255, 255)},
-		LineColor: LineColor{LineColor: color.Black},
+		Null:       Null{bounds: image.Rect(0, 0, 255, 255)},
+		LineColor:  LineColor{LineColor: color.Black},
 		SpaceColor: SpaceColor{SpaceColor: color.Transparent},
-		rows: [16]uint16{
+		rows:       [16]uint16{
 			0x0100, 0x0280, 0x0440, 0x0820,
 			0x1010, 0x2008, 0x4004, 0x8002,
 			0x4004, 0x2008, 0x1010, 0x0820,
